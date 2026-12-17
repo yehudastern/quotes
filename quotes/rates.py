@@ -22,4 +22,4 @@ def convert(amount: float, source: str, target: str) -> float:
         return round(amount * RATES[target], 2)
     if target == HOME:
         return round(amount / RATES[source], 2)
-    return round(amount * RATES[source] / RATES[target], 2)
+    return round(amount * RATES[target] / RATES[source], 2)
